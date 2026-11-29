@@ -11,5 +11,17 @@ Terminal=false
 Type=Application
 
 Name=Karton
+Name[ca]=Karton
+Name[nl]=Karton
+Name[pt_BR]=Karton
+Name[uk]=Karton
 GenericName=Virtual Machine Manager
+GenericName[ca]=Gestor de màquines virtuals
+GenericName[nl]=Beheerder van Virtuele machine
+GenericName[pt_BR]=Gerenciador de máquinas virtuais
+GenericName[uk]=Інструмент керування віртуальними машинами
 Comment=Manage virtual machines
+Comment[ca]=Gestiona màquines virtuals
+Comment[nl]=Virtuele machines beheren
+Comment[pt_BR]=Gerencie máquinas virtuais
+Comment[uk]=Керування віртуальними машинами
