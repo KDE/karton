@@ -1,0 +1,455 @@
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the karton package.
+#
+# SPDX-FileCopyrightText: 2026 Marcus Gama <marcus.gama@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: karton\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-28 01:12+0000\n"
+"PO-Revision-Date: 2026-11-28 06:10-0300\n"
+"Last-Translator: Marcus Gama <marcus.gama@gmail.com>\n"
+"Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#: karton.cpp:120
+#, kde-format
+msgid "no state"
+msgstr "sem estado"
+
+#: karton.cpp:122
+#, kde-format
+msgid "running"
+msgstr "em execução"
+
+#: karton.cpp:124
+#, kde-format
+msgid "blocked"
+msgstr "bloqueada"
+
+#: karton.cpp:126
+#, kde-format
+msgid "paused"
+msgstr "pausada"
+
+#: karton.cpp:128
+#, kde-format
+msgid "shutting down"
+msgstr "desligando"
+
+#: karton.cpp:130
+#, kde-format
+msgid "shutoff"
+msgstr "fechada"
+
+#: karton.cpp:132
+#, kde-format
+msgid "crashed"
+msgstr "travou"
+
+#: karton.cpp:134
+#, kde-format
+msgid "suspended"
+msgstr "suspensa"
+
+#: karton.cpp:136
+#, kde-format
+msgid "unknown"
+msgstr "desconhecido"
+
+#: karton.cpp:331
+#, kde-format
+msgctxt "%1 is the name of the domain"
+msgid "Failed to undefine domain: %1"
+msgstr "Falha ao remover a definição do domínio: %1"
+
+#: karton.cpp:341
+#, kde-format
+msgctxt "%1 is path of the disk file"
+msgid "Failed to delete disk file: %1"
+msgstr "Falha ao excluir o arquivo de disco: %1"
+
+#: karton.cpp:349
+#, kde-format
+msgctxt "%1 is path of the image file"
+msgid "Failed to delete image file: %1"
+msgstr "Falha ao excluir o arquivo de imagem: %1"
+
+#: karton.cpp:412
+#, kde-format
+msgctxt "%1 is the name of the domain"
+msgid "Cannot edit configuration while domain is running: %1"
+msgstr ""
+"Não é possível editar a configuração enquanto o domínio estiver em execução: "
+"%1"
+
+#: karton.cpp:424
+#, kde-format
+msgid "Disk storage cannot be shrunk"
+msgstr "O armazenamento em disco não pode ser reduzido"
+
+#: karton.cpp:434
+#, kde-format
+msgctxt "%1 is the old name, %2 is the new name"
+msgid "Failed to rename domain %1 to %2"
+msgstr "Falha ao renomear o domínio %1 para %2"
+
+#: karton.cpp:443
+#, kde-format
+msgctxt "%1 is the name of the domain"
+msgid "Failed to read configuration for domain: %1"
+msgstr "Falha ao ler a configuração para o domínio: %1"
+
+#: karton.cpp:456
+#, kde-format
+msgctxt "%1 is the name of the domain"
+msgid "Shrinking disk size is not supported for domain: %1"
+msgstr "Não há suporte para a redução do tamanho do disco no domínio: %1"
+
+#: karton.cpp:462
+#, kde-format
+msgctxt "%1 is the name of the domain"
+msgid "Failed to resize disk for domain: %1"
+msgstr "Falha ao redimensionar o disco para o domínio: %1"
+
+#: karton.cpp:470
+#, kde-format
+msgctxt "%1 is the name of the domain"
+msgid "Failed to update configuration for domain: %1"
+msgstr "Falha ao atualizar a configuração para o domínio: %1"
+
+#: karton.cpp:543
+#, kde-format
+msgctxt "%1 is the name of the domain"
+msgid "Failed to eject ISO disk from domain: %1"
+msgstr "Falha ao ejetar o disco ISO do domínio: %1"
+
+#: main.cpp:27
+#, kde-format
+msgctxt "Application name"
+msgid "Karton"
+msgstr "Karton"
+
+#: main.cpp:29
+#, kde-format
+msgctxt "Application description"
+msgid "Manage and run virtual machines with ease"
+msgstr "Gerencie e execute máquinas virtuais com facilidade"
+
+#: main.cpp:31
+#, kde-format
+msgctxt "Copyright statement"
+msgid "(C) KDE"
+msgstr "(C) KDE"
+
+#: main.cpp:33
+#, kde-format
+msgctxt "author name"
+msgid "Aaron Rainbolt"
+msgstr "Aaron Rainbolt"
+
+#: main.cpp:33
+#, kde-format
+msgctxt "author role"
+msgid "Initial developer"
+msgstr "Desenvolvedor inicial"
+
+#: main.cpp:34
+#, kde-format
+msgctxt "author name"
+msgid "Derek Lin"
+msgstr "Derek Lin"
+
+#: main.cpp:34
+#, kde-format
+msgctxt "author role"
+msgid "Developer"
+msgstr "Desenvolvedor"
+
+#: main.cpp:35
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Marcus Gama"
+
+#: main.cpp:35
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "marcus.gama@kde.org"
+
+#: qml/ConfigurationDialog.qml:12
+msgctxt "%1 is the name of the virtual machine"
+msgid "Configure '%1'"
+msgstr "Configurar '%1'"
+
+#: qml/ConfigurationDialog.qml:33
+msgctxt "verb, save VM configuration changes"
+msgid "Save"
+msgstr "Salvar"
+
+#: qml/ConfigurationDialog.qml:46
+msgctxt "%1 is the name of the virtual machine"
+msgid "Updated configuration for VM: %1"
+msgstr "Configuração atualizada para a MV: %1"
+
+#: qml/ConfigurationDialog.qml:63
+msgctxt "@title:group configuration category"
+msgid "General"
+msgstr "Geral"
+
+#: qml/ConfigurationDialog.qml:64
+msgctxt "@title:group configuration category"
+msgid "Hardware"
+msgstr "Hardware"
+
+#: qml/ConfigurationDialog.qml:65
+msgctxt "@title:group configuration category"
+msgid "Storage"
+msgstr "Armazenamento"
+
+#: qml/ConfigurationDialog.qml:95 qml/InstallationDialog.qml:72
+msgctxt "@label:textbox"
+msgid "VM Name:"
+msgstr "Nome da MV:"
+
+#: qml/ConfigurationDialog.qml:117 qml/InstallationDialog.qml:194
+msgctxt "@label:spinbox, RAM"
+msgid "Memory (GB)"
+msgstr "Memória (GB)"
+
+#: qml/ConfigurationDialog.qml:127 qml/InstallationDialog.qml:215
+msgctxt "@label:spinbox, number of cpus"
+msgid "CPUs"
+msgstr "CPUs"
+
+#: qml/ConfigurationDialog.qml:148 qml/InstallationDialog.qml:203
+msgctxt "@label:spinbox"
+msgid "Disk Storage (GB)"
+msgstr "Armazenamento em disco (GB)"
+
+#: qml/InstallationDialog.qml:13
+msgid "Add New Virtual Machine"
+msgstr "Adicionar nova máquina virtual"
+
+#: qml/InstallationDialog.qml:30
+msgctxt "verb, creation button for a new VM"
+msgid "Create"
+msgstr "Criar"
+
+#: qml/InstallationDialog.qml:49
+msgctxt "%1 is the name of the virtual machine"
+msgid "Created VM: %1"
+msgstr "MV criada: %1"
+
+#: qml/InstallationDialog.qml:60
+msgctxt "Error message"
+msgid "Please fill in all required fields"
+msgstr "Por favor, preencha todos os campos obrigatórios"
+
+#: qml/InstallationDialog.qml:73
+msgid "Enter VM Name"
+msgstr "Digite o nome da MV"
+
+#: qml/InstallationDialog.qml:82
+msgctxt "@label:filedialog"
+msgid "Choose a disk image"
+msgstr "Escolha uma imagem de disco"
+
+#: qml/InstallationDialog.qml:84
+msgctxt "name filter for the file dialog"
+msgid "Disk images (*.qcow2 *.raw *.img *.iso *.vdi *.vmdk)"
+msgstr "Imagens de disco (*.qcow2 *.raw *.img *.iso *.vdi *.vmdk)"
+
+#: qml/InstallationDialog.qml:89
+msgid "Could not identify the OS. Please enter an OS Variant."
+msgstr ""
+"Não foi possível identificar o sistema operacional (SO). Por favor, informe "
+"uma variante do SO."
+
+#: qml/InstallationDialog.qml:108
+msgid "Select a disk image"
+msgstr "Selecione uma imagem de disco"
+
+#: qml/InstallationDialog.qml:113
+msgctxt "verb, look for a file in explorer"
+msgid "Browse"
+msgstr "Navegar"
+
+#: qml/InstallationDialog.qml:127
+msgid "OS Variant:"
+msgstr "Variante do SO:"
+
+#: qml/InstallationDialog.qml:138
+msgid "Select or enter an OS variant"
+msgstr "Selecione ou insira uma variante do SO"
+
+#: qml/InstallationDialog.qml:226
+msgctxt "@option:check"
+msgid "Enable hardware acceleration"
+msgstr "Ativar aceleração por hardware"
+
+#: qml/Main.qml:22
+msgctxt "@title:window"
+msgid "Karton Virtual Machine Manager"
+msgstr "Gerenciador de máquinas virtuais Karton"
+
+#: qml/VMListPage.qml:13
+msgctxt "noun, Virtual Machines"
+msgid "Virtual Machines"
+msgstr "Máquinas virtuais"
+
+#: qml/VMListPage.qml:30
+msgctxt "verb, to create a new virtual machine"
+msgid "Create"
+msgstr "Criar"
+
+#: qml/VMListPage.qml:119
+msgctxt "@title, greet user to Karton"
+msgid "Welcome to Karton!"
+msgstr "Bem-vindo ao Karton!"
+
+#: qml/VMListPage.qml:120
+msgid "Create a new virtual machine to proceed."
+msgstr "Crie uma nova máquina virtual para prosseguir."
+
+#: qml/VMPage.qml:25
+msgctxt "verb, stop a VM"
+msgid "Stop"
+msgstr "Parar"
+
+#: qml/VMPage.qml:25
+msgctxt "verb, start a VM"
+msgid "Start"
+msgstr "Iniciar"
+
+#: qml/VMPage.qml:29
+msgctxt "%1 is the name of the virtual machine"
+msgid "Stopping VM: %1!"
+msgstr "Parando MV: %1!"
+
+#: qml/VMPage.qml:32
+msgctxt "%1 is the name of the virtual machine"
+msgid "Starting VM: %1!"
+msgstr "Iniciando MV: %1!"
+
+#: qml/VMPage.qml:37
+msgctxt "verb, stop a VM immediately"
+msgid "Force Stop"
+msgstr "Forçar parada"
+
+#: qml/VMPage.qml:42
+msgctxt "%1 is the name of the virtual machine"
+msgid "Force-stopping VM: %1!"
+msgstr "Forçando parada da MV: %1!"
+
+#: qml/VMPage.qml:46
+msgctxt "verb, delete a VM"
+msgid "Delete"
+msgstr "Excluir"
+
+#: qml/VMPage.qml:51
+msgctxt "%1 is the name of the virtual machine"
+msgid "Error: %1 is still running!"
+msgstr "Erro: %1 ainda está em execução!"
+
+#: qml/VMPage.qml:60
+msgctxt "verb, open viewer for VM"
+msgid "View VM"
+msgstr "Exibir MV"
+
+#: qml/VMPage.qml:69
+msgctxt "%1 is the name of the virtual machine"
+msgid "Opening viewer for: %1"
+msgstr "Abrindo visualizador para: %1"
+
+#: qml/VMPage.qml:138
+msgid "UUID"
+msgstr "UUID"
+
+#: qml/VMPage.qml:143
+msgid "State"
+msgstr "Estado"
+
+#: qml/VMPage.qml:148
+msgid "Maximum Memory (GB)"
+msgstr "Memória máxima (GB)"
+
+#: qml/VMPage.qml:153
+msgid "Memory Usage (GB)"
+msgstr "Uso da memória (GB)"
+
+#: qml/VMPage.qml:158
+msgid "CPUs"
+msgstr "CPUs"
+
+#: qml/VMPage.qml:163
+msgid "Virtual Disk Path"
+msgstr "Caminho do disco virtual"
+
+#: qml/VMPage.qml:168
+msgid "ISO Disk Path"
+msgstr "Caminho do arquivo ISO"
+
+#: qml/VMPage.qml:175
+msgctxt "%1 is the name of the virtual machine"
+msgid "ISO Disk ejected for VM: %1"
+msgstr "Disco ISO ejetado da MV: %1"
+
+#: qml/VMPage.qml:190
+msgctxt "Confirm deleting %1 (virtual machine name)"
+msgid "Delete '%1'?"
+msgstr "Excluir '%1'?"
+
+#: qml/VMPage.qml:207
+msgctxt "%1 is the virtual machine name"
+msgid ""
+"You are about to remove the virtual machine, '%1'. \n"
+"Would you like to remove the disk image as well? \n"
+"This action cannot be undone."
+msgstr ""
+"Você está prestes a remover a máquina virtual '%1'. \n"
+"Deseja remover também a imagem de disco? \n"
+"Esta ação não pode ser desfeita."
+
+#: qml/VMPage.qml:214
+msgctxt "verb, close confirmation dialog"
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: qml/VMPage.qml:222
+msgctxt "action, delete VM but keep disk image"
+msgid "Keep File"
+msgstr "Manter arquivo"
+
+#: qml/VMPage.qml:228 qml/VMPage.qml:241
+msgctxt "%1 is the virtual machine name"
+msgid "Deleted VM: %1"
+msgstr "MV excluída: %1"
+
+#: qml/VMPage.qml:235
+msgctxt "action, delete VM and disk image"
+msgid "Delete Disk"
+msgstr "Excluir disco"
+
+#: qml/VMViewerWindow.qml:15
+msgctxt "%1 is the name of the virtual machine"
+msgid "VM Viewer - %1"
+msgstr "Visualizador de MV - %1"
+
+#: qml/VMViewerWindow.qml:15
+msgid "VM Viewer"
+msgstr "Visualizador de MV"
+
+#: qml/VMViewerWindow.qml:56
+msgid "Exit Full Screen"
+msgstr "Sair da tela cheia"
+
+#: qml/VMViewerWindow.qml:56
+msgid "Full Screen"
+msgstr "Tela cheia"
