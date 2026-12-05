@@ -1,17 +1,15 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR This file is copyright:
+# Copyright (C) 2026 This file is copyright:
 # This file is distributed under the same license as the karton package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# SPDX-FileCopyrightText: 2026 Libor Filípek <libor.filipek@gmail.com>
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: karton\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-28 01:12+0000\n"
-"PO-Revision-Date: 2026-12-03 01:26+0100\n"
+"PO-Revision-Date: 2026-12-04 11:13+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
-"Language-Team: LANGUAGE <kde-i18n-doc@kde.org>\n"
+"Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -22,387 +20,389 @@ msgstr ""
 #: karton.cpp:120
 #, kde-format
 msgid "no state"
-msgstr ""
+msgstr "žádný stav"
 
 #: karton.cpp:122
 #, kde-format
 msgid "running"
-msgstr ""
+msgstr "běžící"
 
 #: karton.cpp:124
 #, kde-format
 msgid "blocked"
-msgstr ""
+msgstr "blokováno"
 
 #: karton.cpp:126
 #, kde-format
 msgid "paused"
-msgstr ""
+msgstr "pozastaveno"
 
 #: karton.cpp:128
 #, kde-format
 msgid "shutting down"
-msgstr ""
+msgstr "vypíná se"
 
 #: karton.cpp:130
 #, kde-format
 msgid "shutoff"
-msgstr ""
+msgstr "vypnuto"
 
 #: karton.cpp:132
 #, kde-format
 msgid "crashed"
-msgstr ""
+msgstr "spadnul"
 
 #: karton.cpp:134
 #, kde-format
 msgid "suspended"
-msgstr ""
+msgstr "pozastaveno"
 
 #: karton.cpp:136
 #, kde-format
 msgid "unknown"
-msgstr ""
+msgstr "neznámý"
 
 #: karton.cpp:331
 #, kde-format
 msgctxt "%1 is the name of the domain"
 msgid "Failed to undefine domain: %1"
-msgstr ""
+msgstr "Nepodařilo se zrušit definici domény: %1"
 
 #: karton.cpp:341
 #, kde-format
 msgctxt "%1 is path of the disk file"
 msgid "Failed to delete disk file: %1"
-msgstr ""
+msgstr "Nepodařilo se odstranit soubor na disku: %1"
 
 #: karton.cpp:349
 #, kde-format
 msgctxt "%1 is path of the image file"
 msgid "Failed to delete image file: %1"
-msgstr ""
+msgstr "Nepodařilo se odstranit soubor obrazu: %1"
 
 #: karton.cpp:412
 #, kde-format
 msgctxt "%1 is the name of the domain"
 msgid "Cannot edit configuration while domain is running: %1"
-msgstr ""
+msgstr "Nastavení nelze upravit, pokud doména běží: %1"
 
 #: karton.cpp:424
 #, kde-format
 msgid "Disk storage cannot be shrunk"
-msgstr ""
+msgstr "Velikost diskového úložiště nelze zmenšit"
 
 #: karton.cpp:434
 #, kde-format
 msgctxt "%1 is the old name, %2 is the new name"
 msgid "Failed to rename domain %1 to %2"
-msgstr ""
+msgstr "Nepodařilo se přejmenovat doménu %1 na %2"
 
 #: karton.cpp:443
 #, kde-format
 msgctxt "%1 is the name of the domain"
 msgid "Failed to read configuration for domain: %1"
-msgstr ""
+msgstr "Nepodařilo se načíst nastavení pro doménu: %1"
 
 #: karton.cpp:456
 #, kde-format
 msgctxt "%1 is the name of the domain"
 msgid "Shrinking disk size is not supported for domain: %1"
-msgstr ""
+msgstr "Zmenšení velikosti disku není podporováno pro doménu: %1"
 
 #: karton.cpp:462
 #, kde-format
 msgctxt "%1 is the name of the domain"
 msgid "Failed to resize disk for domain: %1"
-msgstr ""
+msgstr "Nepodařilo se změnit velikost disku pro doménu: %1"
 
 #: karton.cpp:470
 #, kde-format
 msgctxt "%1 is the name of the domain"
 msgid "Failed to update configuration for domain: %1"
-msgstr ""
+msgstr "Nepodařilo se aktualizovat nastavení pro doménu: %1"
 
 #: karton.cpp:543
 #, kde-format
 msgctxt "%1 is the name of the domain"
 msgid "Failed to eject ISO disk from domain: %1"
-msgstr ""
+msgstr "Nepodařilo se vysunout disk ISO z domény: %1"
 
 #: main.cpp:27
 #, kde-format
 msgctxt "Application name"
 msgid "Karton"
-msgstr ""
+msgstr "Karton"
 
 #: main.cpp:29
 #, kde-format
 msgctxt "Application description"
 msgid "Manage and run virtual machines with ease"
-msgstr ""
+msgstr "Snadná správa a provoz virtuálních strojů"
 
 #: main.cpp:31
 #, kde-format
 msgctxt "Copyright statement"
 msgid "(C) KDE"
-msgstr ""
+msgstr "(C) KDE"
 
 #: main.cpp:33
 #, kde-format
 msgctxt "author name"
 msgid "Aaron Rainbolt"
-msgstr ""
+msgstr "Aaron Rainbolt"
 
 #: main.cpp:33
 #, kde-format
 msgctxt "author role"
 msgid "Initial developer"
-msgstr ""
+msgstr "Původní vývojář"
 
 #: main.cpp:34
 #, kde-format
 msgctxt "author name"
 msgid "Derek Lin"
-msgstr ""
+msgstr "Derek Lin"
 
 #: main.cpp:34
 #, kde-format
 msgctxt "author role"
 msgid "Developer"
-msgstr ""
+msgstr "Vývojář"
 
 #: main.cpp:35
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr ""
+msgstr "Libor Filípek"
 
 #: main.cpp:35
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr ""
+msgstr "libor.filipek@gmail.com"
 
 #: qml/ConfigurationDialog.qml:12
 msgctxt "%1 is the name of the virtual machine"
 msgid "Configure '%1'"
-msgstr ""
+msgstr "Nastavit '%1'"
 
 #: qml/ConfigurationDialog.qml:33
 msgctxt "verb, save VM configuration changes"
 msgid "Save"
-msgstr ""
+msgstr "Uložit"
 
 #: qml/ConfigurationDialog.qml:46
 msgctxt "%1 is the name of the virtual machine"
 msgid "Updated configuration for VM: %1"
-msgstr ""
+msgstr "Aktualizovaná konfigurace virtuálního stroje: %1"
 
 #: qml/ConfigurationDialog.qml:63
 msgctxt "@title:group configuration category"
 msgid "General"
-msgstr ""
+msgstr "Obecné"
 
 #: qml/ConfigurationDialog.qml:64
 msgctxt "@title:group configuration category"
 msgid "Hardware"
-msgstr ""
+msgstr "Hardware"
 
 #: qml/ConfigurationDialog.qml:65
 msgctxt "@title:group configuration category"
 msgid "Storage"
-msgstr ""
+msgstr "Úložiště"
 
 #: qml/ConfigurationDialog.qml:95 qml/InstallationDialog.qml:72
 msgctxt "@label:textbox"
 msgid "VM Name:"
-msgstr ""
+msgstr "Název virt. stroje:"
 
 #: qml/ConfigurationDialog.qml:117 qml/InstallationDialog.qml:194
 msgctxt "@label:spinbox, RAM"
 msgid "Memory (GB)"
-msgstr ""
+msgstr "Paměť (GB)"
 
 #: qml/ConfigurationDialog.qml:127 qml/InstallationDialog.qml:215
 msgctxt "@label:spinbox, number of cpus"
 msgid "CPUs"
-msgstr ""
+msgstr "CPU"
 
 #: qml/ConfigurationDialog.qml:148 qml/InstallationDialog.qml:203
 msgctxt "@label:spinbox"
 msgid "Disk Storage (GB)"
-msgstr ""
+msgstr "Kapacita disku (GB)"
 
 #: qml/InstallationDialog.qml:13
 msgid "Add New Virtual Machine"
-msgstr ""
+msgstr "Přidat nový virtuální stroj"
 
 #: qml/InstallationDialog.qml:30
 msgctxt "verb, creation button for a new VM"
 msgid "Create"
-msgstr ""
+msgstr "Vytvořit"
 
 #: qml/InstallationDialog.qml:49
 msgctxt "%1 is the name of the virtual machine"
 msgid "Created VM: %1"
-msgstr ""
+msgstr "Vytvořen virtuální stroj: %1"
 
 #: qml/InstallationDialog.qml:60
 msgctxt "Error message"
 msgid "Please fill in all required fields"
-msgstr ""
+msgstr "Vyplňte prosím všechna požadovaná pole"
 
 #: qml/InstallationDialog.qml:73
 msgid "Enter VM Name"
-msgstr ""
+msgstr "Zadejte název virtuálního stroje"
 
 #: qml/InstallationDialog.qml:82
 msgctxt "@label:filedialog"
 msgid "Choose a disk image"
-msgstr ""
+msgstr "Vyberte obraz disku"
 
 #: qml/InstallationDialog.qml:84
 msgctxt "name filter for the file dialog"
 msgid "Disk images (*.qcow2 *.raw *.img *.iso *.vdi *.vmdk)"
-msgstr ""
+msgstr "Obrazy disků (*.qcow2, *.raw, *.img, *.iso, *.vdi, *.vmdk)"
 
 #: qml/InstallationDialog.qml:89
 msgid "Could not identify the OS. Please enter an OS Variant."
 msgstr ""
+"Nedařilo se identifikovat operační systém. Zadejte prosím variantu "
+"operačního systému."
 
 #: qml/InstallationDialog.qml:108
 msgid "Select a disk image"
-msgstr ""
+msgstr "Vybrat obraz disku"
 
 #: qml/InstallationDialog.qml:113
 msgctxt "verb, look for a file in explorer"
 msgid "Browse"
-msgstr ""
+msgstr "Procházet"
 
 #: qml/InstallationDialog.qml:127
 msgid "OS Variant:"
-msgstr ""
+msgstr "Varianta OS:"
 
 #: qml/InstallationDialog.qml:138
 msgid "Select or enter an OS variant"
-msgstr ""
+msgstr "Vyberte nebo zadejte variantu operačního systému"
 
 #: qml/InstallationDialog.qml:226
 msgctxt "@option:check"
 msgid "Enable hardware acceleration"
-msgstr ""
+msgstr "Povolit hardwarovou akceleraci"
 
 #: qml/Main.qml:22
 msgctxt "@title:window"
 msgid "Karton Virtual Machine Manager"
-msgstr ""
+msgstr "Správce virtuálních strojů Karton"
 
 #: qml/VMListPage.qml:13
 msgctxt "noun, Virtual Machines"
 msgid "Virtual Machines"
-msgstr ""
+msgstr "Virtuální stroje"
 
 #: qml/VMListPage.qml:30
 msgctxt "verb, to create a new virtual machine"
 msgid "Create"
-msgstr ""
+msgstr "Vytvořit"
 
 #: qml/VMListPage.qml:119
 msgctxt "@title, greet user to Karton"
 msgid "Welcome to Karton!"
-msgstr ""
+msgstr "Vítejte v Kartonu!"
 
 #: qml/VMListPage.qml:120
 msgid "Create a new virtual machine to proceed."
-msgstr ""
+msgstr "Chcete-li pokračovat, vytvořte nový virtuální stroj."
 
 #: qml/VMPage.qml:25
 msgctxt "verb, stop a VM"
 msgid "Stop"
-msgstr ""
+msgstr "Zastavit"
 
 #: qml/VMPage.qml:25
 msgctxt "verb, start a VM"
 msgid "Start"
-msgstr ""
+msgstr "Spustit"
 
 #: qml/VMPage.qml:29
 msgctxt "%1 is the name of the virtual machine"
 msgid "Stopping VM: %1!"
-msgstr ""
+msgstr "Zastavování virt. stroje: %1!"
 
 #: qml/VMPage.qml:32
 msgctxt "%1 is the name of the virtual machine"
 msgid "Starting VM: %1!"
-msgstr ""
+msgstr "Startování virt. stroje: %1!"
 
 #: qml/VMPage.qml:37
 msgctxt "verb, stop a VM immediately"
 msgid "Force Stop"
-msgstr ""
+msgstr "Vynutit zastavení"
 
 #: qml/VMPage.qml:42
 msgctxt "%1 is the name of the virtual machine"
 msgid "Force-stopping VM: %1!"
-msgstr ""
+msgstr "Vynucené zastavování virt. stroje: %1!"
 
 #: qml/VMPage.qml:46
 msgctxt "verb, delete a VM"
 msgid "Delete"
-msgstr ""
+msgstr "Smazat"
 
 #: qml/VMPage.qml:51
 msgctxt "%1 is the name of the virtual machine"
 msgid "Error: %1 is still running!"
-msgstr ""
+msgstr "Chyba: %1 stále běží!"
 
 #: qml/VMPage.qml:60
 msgctxt "verb, open viewer for VM"
 msgid "View VM"
-msgstr ""
+msgstr "Zobrazit virt. stroj"
 
 #: qml/VMPage.qml:69
 msgctxt "%1 is the name of the virtual machine"
 msgid "Opening viewer for: %1"
-msgstr ""
+msgstr "Spuštění prohlížeče pro: %1"
 
 #: qml/VMPage.qml:138
 msgid "UUID"
-msgstr ""
+msgstr "UUID"
 
 #: qml/VMPage.qml:143
 msgid "State"
-msgstr ""
+msgstr "Stav"
 
 #: qml/VMPage.qml:148
 msgid "Maximum Memory (GB)"
-msgstr ""
+msgstr "Maximum paměti (GB)"
 
 #: qml/VMPage.qml:153
 msgid "Memory Usage (GB)"
-msgstr ""
+msgstr "Využití paměti (GB)"
 
 #: qml/VMPage.qml:158
 msgid "CPUs"
-msgstr ""
+msgstr "CPU"
 
 #: qml/VMPage.qml:163
 msgid "Virtual Disk Path"
-msgstr ""
+msgstr "Cesta k virtuálnímu disku"
 
 #: qml/VMPage.qml:168
 msgid "ISO Disk Path"
-msgstr ""
+msgstr "Cesta k ISO disku"
 
 #: qml/VMPage.qml:175
 msgctxt "%1 is the name of the virtual machine"
 msgid "ISO Disk ejected for VM: %1"
-msgstr ""
+msgstr "ISO disk byl vysunut z virtuálního stroje: %1"
 
 #: qml/VMPage.qml:190
 msgctxt "Confirm deleting %1 (virtual machine name)"
 msgid "Delete '%1'?"
-msgstr ""
+msgstr "Smazat '%1'?"
 
 #: qml/VMPage.qml:207
 msgctxt "%1 is the virtual machine name"
@@ -411,40 +411,43 @@ msgid ""
 "Would you like to remove the disk image as well? \n"
 "This action cannot be undone."
 msgstr ""
+"Chystáte se odstranit virtuální stroj '%1'. \n"
+"Chcete odstranit také obraz disku? \n"
+"Tuto akci nelze vrátit zpět."
 
 #: qml/VMPage.qml:214
 msgctxt "verb, close confirmation dialog"
 msgid "Cancel"
-msgstr ""
+msgstr "Zrušit"
 
 #: qml/VMPage.qml:222
 msgctxt "action, delete VM but keep disk image"
 msgid "Keep File"
-msgstr ""
+msgstr "Zachovat soubor"
 
 #: qml/VMPage.qml:228 qml/VMPage.qml:241
 msgctxt "%1 is the virtual machine name"
 msgid "Deleted VM: %1"
-msgstr ""
+msgstr "Smazaný virt. stroj: %1"
 
 #: qml/VMPage.qml:235
 msgctxt "action, delete VM and disk image"
 msgid "Delete Disk"
-msgstr ""
+msgstr "Smazat disk"
 
 #: qml/VMViewerWindow.qml:15
 msgctxt "%1 is the name of the virtual machine"
 msgid "VM Viewer - %1"
-msgstr ""
+msgstr "Prohlížeč virt. stroje – %1"
 
 #: qml/VMViewerWindow.qml:15
 msgid "VM Viewer"
-msgstr ""
+msgstr "Prohlížeč virt. stroje"
 
 #: qml/VMViewerWindow.qml:56
 msgid "Exit Full Screen"
-msgstr ""
+msgstr "Ukončit celoobrazovkový režim"
 
 #: qml/VMViewerWindow.qml:56
 msgid "Full Screen"
-msgstr ""
+msgstr "Celá obrazovka"
