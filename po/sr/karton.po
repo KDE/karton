@@ -1,0 +1,453 @@
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: karton\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-28 01:12+0000\n"
+"PO-Revision-Date: 2026-12-12 09:30+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
+"Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
+"Language: sr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
+"%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Accelerator-Marker: &\n"
+"X-Text-Markup: kde4\n"
+"X-Environment: kde\n"
+
+#: karton.cpp:120
+#, kde-format
+msgid "no state"
+msgstr "без стања"
+
+#: karton.cpp:122
+#, kde-format
+msgid "running"
+msgstr "ради"
+
+#: karton.cpp:124
+#, kde-format
+msgid "blocked"
+msgstr "блокирана"
+
+#: karton.cpp:126
+#, kde-format
+msgid "paused"
+msgstr "паузирана"
+
+#: karton.cpp:128
+#, kde-format
+msgid "shutting down"
+msgstr "гаси се"
+
+#: karton.cpp:130
+#, kde-format
+msgid "shutoff"
+msgstr "угашена"
+
+#: karton.cpp:132
+#, kde-format
+msgid "crashed"
+msgstr "срушила се"
+
+#: karton.cpp:134
+#, kde-format
+msgid "suspended"
+msgstr "суспендована"
+
+#: karton.cpp:136
+#, kde-format
+msgid "unknown"
+msgstr "непозната"
+
+#: karton.cpp:331
+#, kde-format
+msgctxt "%1 is the name of the domain"
+msgid "Failed to undefine domain: %1"
+msgstr "Не могу да уклоним дефиницију домена: %1"
+
+#: karton.cpp:341
+#, kde-format
+msgctxt "%1 is path of the disk file"
+msgid "Failed to delete disk file: %1"
+msgstr "Не могу да обришем фајл диска: %1"
+
+#: karton.cpp:349
+#, kde-format
+msgctxt "%1 is path of the image file"
+msgid "Failed to delete image file: %1"
+msgstr "Не могу да обришем фајл слике: %1"
+
+#: karton.cpp:412
+#, kde-format
+msgctxt "%1 is the name of the domain"
+msgid "Cannot edit configuration while domain is running: %1"
+msgstr "Не могу да мењам поставу док домен ради: %1"
+
+#: karton.cpp:424
+#, kde-format
+msgid "Disk storage cannot be shrunk"
+msgstr "Простор на диску не може да се смањи"
+
+#: karton.cpp:434
+#, kde-format
+msgctxt "%1 is the old name, %2 is the new name"
+msgid "Failed to rename domain %1 to %2"
+msgstr "Не могу да преименујем домен %1 у %2"
+
+#: karton.cpp:443
+#, kde-format
+msgctxt "%1 is the name of the domain"
+msgid "Failed to read configuration for domain: %1"
+msgstr "Не могу да прочитам поставу домена: %1"
+
+#: karton.cpp:456
+#, kde-format
+msgctxt "%1 is the name of the domain"
+msgid "Shrinking disk size is not supported for domain: %1"
+msgstr "Смањење величине диска није подржано за домен: %1"
+
+#: karton.cpp:462
+#, kde-format
+msgctxt "%1 is the name of the domain"
+msgid "Failed to resize disk for domain: %1"
+msgstr "Не могу да променим величину диска домена: %1"
+
+#: karton.cpp:470
+#, kde-format
+msgctxt "%1 is the name of the domain"
+msgid "Failed to update configuration for domain: %1"
+msgstr "Не могу да ажурирам поставу домена: %1"
+
+#: karton.cpp:543
+#, kde-format
+msgctxt "%1 is the name of the domain"
+msgid "Failed to eject ISO disk from domain: %1"
+msgstr "Не могу да избацим ИСО диск из домена: %1"
+
+#: main.cpp:27
+#, kde-format
+msgctxt "Application name"
+msgid "Karton"
+msgstr "Karton"
+
+#: main.cpp:29
+#, kde-format
+msgctxt "Application description"
+msgid "Manage and run virtual machines with ease"
+msgstr "Лако управљање виртуелним машинама и њихово покретање"
+
+#: main.cpp:31
+#, kde-format
+msgctxt "Copyright statement"
+msgid "(C) KDE"
+msgstr "© КДЕ"
+
+#: main.cpp:33
+#, kde-format
+msgctxt "author name"
+msgid "Aaron Rainbolt"
+msgstr "Aaron Rainbolt"
+
+#: main.cpp:33
+#, kde-format
+msgctxt "author role"
+msgid "Initial developer"
+msgstr "Првобитни програмер"
+
+#: main.cpp:34
+#, kde-format
+msgctxt "author name"
+msgid "Derek Lin"
+msgstr "Derek Lin"
+
+#: main.cpp:34
+#, kde-format
+msgctxt "author role"
+msgid "Developer"
+msgstr "Програмер"
+
+#: main.cpp:35
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Немања Хиршл"
+
+#: main.cpp:35
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "nemhirsl@gmail.com"
+
+#: qml/ConfigurationDialog.qml:12
+msgctxt "%1 is the name of the virtual machine"
+msgid "Configure '%1'"
+msgstr "Подешавање „%1“"
+
+#: qml/ConfigurationDialog.qml:33
+msgctxt "verb, save VM configuration changes"
+msgid "Save"
+msgstr "Сачувај"
+
+#: qml/ConfigurationDialog.qml:46
+msgctxt "%1 is the name of the virtual machine"
+msgid "Updated configuration for VM: %1"
+msgstr "Ажурирана постава виртуелне машине: %1"
+
+#: qml/ConfigurationDialog.qml:63
+msgctxt "@title:group configuration category"
+msgid "General"
+msgstr "Опште"
+
+#: qml/ConfigurationDialog.qml:64
+msgctxt "@title:group configuration category"
+msgid "Hardware"
+msgstr "Хардвер"
+
+#: qml/ConfigurationDialog.qml:65
+msgctxt "@title:group configuration category"
+msgid "Storage"
+msgstr "Складиште"
+
+#: qml/ConfigurationDialog.qml:95 qml/InstallationDialog.qml:72
+msgctxt "@label:textbox"
+msgid "VM Name:"
+msgstr "Име виртуелне машине:"
+
+#: qml/ConfigurationDialog.qml:117 qml/InstallationDialog.qml:194
+msgctxt "@label:spinbox, RAM"
+msgid "Memory (GB)"
+msgstr "Меморија (GB)"
+
+#: qml/ConfigurationDialog.qml:127 qml/InstallationDialog.qml:215
+msgctxt "@label:spinbox, number of cpus"
+msgid "CPUs"
+msgstr "ЦПУ‑ови"
+
+#: qml/ConfigurationDialog.qml:148 qml/InstallationDialog.qml:203
+msgctxt "@label:spinbox"
+msgid "Disk Storage (GB)"
+msgstr "Простор на диску (GB)"
+
+#: qml/InstallationDialog.qml:13
+msgid "Add New Virtual Machine"
+msgstr "Додавање нове виртуелне машине"
+
+#: qml/InstallationDialog.qml:30
+msgctxt "verb, creation button for a new VM"
+msgid "Create"
+msgstr "Направи"
+
+#: qml/InstallationDialog.qml:49
+msgctxt "%1 is the name of the virtual machine"
+msgid "Created VM: %1"
+msgstr "Направљена виртуелна машина: %1"
+
+#: qml/InstallationDialog.qml:60
+msgctxt "Error message"
+msgid "Please fill in all required fields"
+msgstr "Попуните сва обавезна поља"
+
+#: qml/InstallationDialog.qml:73
+msgid "Enter VM Name"
+msgstr "Унесите име виртуелне машине"
+
+#: qml/InstallationDialog.qml:82
+msgctxt "@label:filedialog"
+msgid "Choose a disk image"
+msgstr "Избор одраза диска"
+
+#: qml/InstallationDialog.qml:84
+msgctxt "name filter for the file dialog"
+msgid "Disk images (*.qcow2 *.raw *.img *.iso *.vdi *.vmdk)"
+msgstr "Одрази диска (*.qcow2 *.raw *.img *.iso *.vdi *.vmdk)"
+
+#: qml/InstallationDialog.qml:89
+msgid "Could not identify the OS. Please enter an OS Variant."
+msgstr ""
+"Не могу да препознам оперативни систем. Унесите варијанту оперативног "
+"система."
+
+#: qml/InstallationDialog.qml:108
+msgid "Select a disk image"
+msgstr "Изаберите одраз диска"
+
+#: qml/InstallationDialog.qml:113
+msgctxt "verb, look for a file in explorer"
+msgid "Browse"
+msgstr "Прегледај"
+
+#: qml/InstallationDialog.qml:127
+msgid "OS Variant:"
+msgstr "Варијанта оперативног система:"
+
+#: qml/InstallationDialog.qml:138
+msgid "Select or enter an OS variant"
+msgstr "Изаберите или унесите варијанту оперативног система"
+
+#: qml/InstallationDialog.qml:226
+msgctxt "@option:check"
+msgid "Enable hardware acceleration"
+msgstr "Укључи хардверско убрзање"
+
+#: qml/Main.qml:22
+msgctxt "@title:window"
+msgid "Karton Virtual Machine Manager"
+msgstr "Менаџер виртуелних машина Karton"
+
+#: qml/VMListPage.qml:13
+msgctxt "noun, Virtual Machines"
+msgid "Virtual Machines"
+msgstr "Виртуелне машине"
+
+#: qml/VMListPage.qml:30
+msgctxt "verb, to create a new virtual machine"
+msgid "Create"
+msgstr "Направи"
+
+#: qml/VMListPage.qml:119
+msgctxt "@title, greet user to Karton"
+msgid "Welcome to Karton!"
+msgstr "Добро дошли у Karton!"
+
+#: qml/VMListPage.qml:120
+msgid "Create a new virtual machine to proceed."
+msgstr "Направите нову виртуелну машину да бисте наставили."
+
+#: qml/VMPage.qml:25
+msgctxt "verb, stop a VM"
+msgid "Stop"
+msgstr "Заустави"
+
+#: qml/VMPage.qml:25
+msgctxt "verb, start a VM"
+msgid "Start"
+msgstr "Покрени"
+
+#: qml/VMPage.qml:29
+msgctxt "%1 is the name of the virtual machine"
+msgid "Stopping VM: %1!"
+msgstr "Заустављам виртуелну машину: %1!"
+
+#: qml/VMPage.qml:32
+msgctxt "%1 is the name of the virtual machine"
+msgid "Starting VM: %1!"
+msgstr "Покрећем виртуелну машину: %1!"
+
+#: qml/VMPage.qml:37
+msgctxt "verb, stop a VM immediately"
+msgid "Force Stop"
+msgstr "Принудно заустави"
+
+#: qml/VMPage.qml:42
+msgctxt "%1 is the name of the virtual machine"
+msgid "Force-stopping VM: %1!"
+msgstr "Принудно заустављам виртуелну машину: %1!"
+
+#: qml/VMPage.qml:46
+msgctxt "verb, delete a VM"
+msgid "Delete"
+msgstr "Обриши"
+
+#: qml/VMPage.qml:51
+msgctxt "%1 is the name of the virtual machine"
+msgid "Error: %1 is still running!"
+msgstr "Грешка: %1 још увек ради!"
+
+#: qml/VMPage.qml:60
+msgctxt "verb, open viewer for VM"
+msgid "View VM"
+msgstr "Прикажи виртуелну машину"
+
+#: qml/VMPage.qml:69
+msgctxt "%1 is the name of the virtual machine"
+msgid "Opening viewer for: %1"
+msgstr "Отварам приказивач за: %1"
+
+#: qml/VMPage.qml:138
+msgid "UUID"
+msgstr "УУИД"
+
+#: qml/VMPage.qml:143
+msgid "State"
+msgstr "Стање"
+
+#: qml/VMPage.qml:148
+msgid "Maximum Memory (GB)"
+msgstr "Највећа меморија (GB)"
+
+#: qml/VMPage.qml:153
+msgid "Memory Usage (GB)"
+msgstr "Искоришћење меморије (GB)"
+
+#: qml/VMPage.qml:158
+msgid "CPUs"
+msgstr "ЦПУ‑ови"
+
+#: qml/VMPage.qml:163
+msgid "Virtual Disk Path"
+msgstr "Путања виртуелног диска"
+
+#: qml/VMPage.qml:168
+msgid "ISO Disk Path"
+msgstr "Путања ИСО диска"
+
+#: qml/VMPage.qml:175
+msgctxt "%1 is the name of the virtual machine"
+msgid "ISO Disk ejected for VM: %1"
+msgstr "ИСО диск избачен из виртуелне машине: %1"
+
+#: qml/VMPage.qml:190
+msgctxt "Confirm deleting %1 (virtual machine name)"
+msgid "Delete '%1'?"
+msgstr "Обрисати „%1“?"
+
+#: qml/VMPage.qml:207
+msgctxt "%1 is the virtual machine name"
+msgid ""
+"You are about to remove the virtual machine, '%1'. \n"
+"Would you like to remove the disk image as well? \n"
+"This action cannot be undone."
+msgstr ""
+"Управо ћете уклонити виртуелну машину „%1“. \n"
+"Желите ли да уклоните и одраз диска? \n"
+"Ова радња се не може опозвати."
+
+#: qml/VMPage.qml:214
+msgctxt "verb, close confirmation dialog"
+msgid "Cancel"
+msgstr "Одустани"
+
+#: qml/VMPage.qml:222
+msgctxt "action, delete VM but keep disk image"
+msgid "Keep File"
+msgstr "Задржи фајл"
+
+#: qml/VMPage.qml:228 qml/VMPage.qml:241
+msgctxt "%1 is the virtual machine name"
+msgid "Deleted VM: %1"
+msgstr "Обрисана виртуелна машина: %1"
+
+#: qml/VMPage.qml:235
+msgctxt "action, delete VM and disk image"
+msgid "Delete Disk"
+msgstr "Обриши диск"
+
+#: qml/VMViewerWindow.qml:15
+msgctxt "%1 is the name of the virtual machine"
+msgid "VM Viewer - %1"
+msgstr "Приказивач виртуелне машине - %1"
+
+#: qml/VMViewerWindow.qml:15
+msgid "VM Viewer"
+msgstr "Приказивач виртуелне машине"
+
+#: qml/VMViewerWindow.qml:56
+msgid "Exit Full Screen"
+msgstr "Напусти цео екран"
+
+#: qml/VMViewerWindow.qml:56
+msgid "Full Screen"
+msgstr "Цео екран"
